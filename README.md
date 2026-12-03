@@ -47,8 +47,7 @@
   <img src="https://streak-stats.demolab.com?user=abdrzakk-jpg&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=18&order=3" height="140" alt="streak graph"  />
   
   **abdrzakk's Stats:**
-
-  <img src="https://github-stats-extended.vercel.app/api?username=abdrzakk-jpg&rank_icon=github&custom_title=abdrzakk-jpg%3A&show_icons=true&include_all_commits=true&theme=dark " height="150" alt="stats graph"/>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=abdrzakk-jpg&rank_icon=github&custom_title=abdrzak-jpg%3A&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=abdrzakk-jpg&rank_icon=github&custom_title=abdrzak-jpg%3A&show_icons=true&include_all_commits=true&theme=dark)
 
 **Contribution's Graph**
 <img src="https://raw.githubusercontent.com/abdrzakk-jpg/abdrzakk-jpg/activity-graph-output/activity-graph.svg?radius=16&theme=high-contrast&area=true&order=5&custom_title=Contribution's%20Graph&hide_border=true" height="300" alt="activity-graph graph"/>
