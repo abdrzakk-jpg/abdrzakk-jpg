@@ -40,29 +40,38 @@
 <img src="https://skillicons.dev/icons?i=c" height="60" alt="c logo"  />
 </div>
 
-<div data-importer="stats" align="center">
 
+-----
+
+<h3>Number's Language: </h3>
+
+<div data-importer="stats" align="center">
+  
 **Streak's !:**
 
   <img src="https://streak-stats.demolab.com?user=abdrzakk-jpg&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=18&order=3" height="140" alt="streak graph"  />
+
+----
   
   **abdrzakk's Stats:**
+  
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=abdrzakk-jpg&rank_icon=github&custom_title=abdrzak-jpg%3A&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=abdrzakk-jpg&rank_icon=github&custom_title=abdrzak-jpg%3A&show_icons=true&include_all_commits=true&theme=dark)
+
+----
 
 **Contribution's Graph**
 <img src="https://raw.githubusercontent.com/abdrzakk-jpg/abdrzakk-jpg/activity-graph-output/activity-graph.svg?radius=16&theme=high-contrast&area=true&order=5&custom_title=Contribution's%20Graph&hide_border=true" height="300" alt="activity-graph graph"/>
 
+----
+
 </div>
 
----
-
-**Contact Me on: **
+**Contact Me on:**
 
 <div data-importer="socials" align="center" >
  <a href="https://www.linkedin.com/in/abdrzakk-hadjkouider-5a1607358/">
  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
  </a>
-
  <a href="https://api.whatsapp.com/send/?phone=213669077156&text=Hello%20There!&type=phone_number&app_absent=0" >
  <img src="https://img.shields.io/static/v1?message=WhatsApp&logo=whatsapp&label=&color=00bb00&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo"  />
  </a>
