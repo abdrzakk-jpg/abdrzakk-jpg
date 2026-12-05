@@ -1,7 +1,9 @@
 <h1 data-importer="text" align="center">Hello ?</h1>
 
 <div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=abdrzakk.visitor-badge&left_text=visitors:&left_color=%2300a2ff&right_color=%239e9900&format=true&radius=0&height=25"  />
+  
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge&left_text=Views&left_color=%2303009e&right_color=%233700ff&format=true&logo=github&radius=0&height=25)
+
 </div>
 
 <h5 data-importer="text" align="center">Hello, I'm abdrzak, a backend developer & University Student At CS Department, And Take a summary of me !:</h5>
@@ -64,17 +66,21 @@
 
 ----
 
+
+
+----
+
 </div>
 
 **Contact Me on:**
 
-<div data-importer="socials" align="center" >
- <a href="https://www.linkedin.com/in/abdrzakk-hadjkouider-5a1607358/">
- <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
- </a>
- <a href="https://api.whatsapp.com/send/?phone=213669077156&text=Hello%20There!&type=phone_number&app_absent=0" >
- <img src="https://img.shields.io/static/v1?message=WhatsApp&logo=whatsapp&label=&color=00bb00&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo"  />
- </a>
-</div>
+![Static Badge](https://img.shields.io/badge/linkedin-non?style=flat-square&logo=linkedin&logoColor=white&color=%230A66C2&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fabdrzakk-hadjkouider-5a1607358%2F)
+   
+![Static Badge](https://img.shields.io/badge/whatsapp-black?style=flat-square&logo=whatsapp&logoColor=white&color=%2311aa55&link=https%3A%2F%2Fwa.me%2Fsend%2F%3Fphone%3D213669077156)
+
+![Static Badge](https://img.shields.io/badge/abdrzakk.dz%40gmail.com-blue?style=flat-square&logo=gmail&logoColor=white&color=%23C5221F&link=mailto%3Aabdrzakk.dz%40gmail.com)
+
 
 ---
+
+Good Luck <3
