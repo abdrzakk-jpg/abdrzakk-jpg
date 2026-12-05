@@ -2,7 +2,7 @@
 
 <div data-importer="profile-views" align="center">
   
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge&left_text=Views&left_color=%2303009e&right_color=%233700ff&format=true&logo=github&radius=0&height=25)
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=abdrzakk-jpg&left_text=Views&left_color=%2303009e&right_color=%233700ff&format=true&logo=github&radius=0&height=25)
 
 </div>
 
